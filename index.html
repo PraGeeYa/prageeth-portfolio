@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prageeth Weerasekara | Portfolio</title>
+    
+    <!-- Tailwind CDN (Meken thama install nokara wada karanne) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Ube Blue Theme Colors Tika -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0a192f", // Dark Navy Blue background
+              secondary: "#64ffda", // Neon/Cyan accent color
+              glass: "rgba(255, 255, 255, 0.05)", // Glassmorphism effect
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
