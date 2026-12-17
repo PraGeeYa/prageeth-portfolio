@@ -21,7 +21,7 @@ export const profile = {
 };
 
 export const status = [
-  { label: 'Working at', value: 'ICC', icon: 'briefcase' },
+  { label: 'Previously at', value: 'Capital Maharaja Group', icon: 'briefcase' },
   { label: 'Studying at', value: 'SLIIT — 4th Year, BSc IT', icon: 'book' },
   { label: 'Based in', value: 'Colombo, Sri Lanka', icon: 'pin' },
 ];
@@ -40,14 +40,14 @@ export const about = [
     text: 'BSc (Hons) in Information Technology at the Sri Lanka Institute of Information Technology (SLIIT), Malabe.',
   },
   {
-    icon: 'briefcase',
-    title: 'Working at ICC',
-    text: 'Managing corporate domain administration and executive tracking systems.',
-  },
-  {
     icon: 'award',
     title: 'Former trainee at Capital Maharaja Group',
     text: 'Software Development Trainee in Group IT — worked on the MIM Student Portal and the Kevilton Smart Home App.',
+  },
+  {
+    icon: 'web',
+    title: 'Building & shipping',
+    text: 'Recently built EduJourney and the Weerasekara Concrete Work website — full-stack apps made for real users.',
   },
   {
     icon: 'target',
@@ -191,14 +191,6 @@ export const projects = [
 ];
 
 export const journey = [
-  {
-    type: 'Experience',
-    title: 'Domain Administration & Executive Tracking',
-    org: 'ICC',
-    period: 'Present',
-    desc: 'Managing corporate domain administration and executive tracking systems.',
-    current: true,
-  },
   {
     type: 'Experience',
     title: 'Software Development Trainee — Group IT',
