@@ -3,7 +3,7 @@ import {
   AnimatePresence, animate, motion, useInView, useMotionValue, useReducedMotion, useSpring, useTransform,
 } from 'framer-motion';
 import { FiArrowDown, FiArrowRight, FiDownload, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
-import { SiMongodb, SiReact, SiSpringboot, SiTailwindcss } from 'react-icons/si';
+import { SiFastapi, SiNextdotjs, SiPython, SiReact } from 'react-icons/si';
 import { profile, stats, status } from '../data/portfolio';
 import { Icon } from './ui';
 
@@ -75,9 +75,9 @@ function CountUp({ value }) {
 
 const badges = [
   { icon: SiReact, label: 'React', cls: 'left-[-6%] top-[14%]', color: 'text-sky-500', delay: 0 },
-  { icon: SiSpringboot, label: 'Spring Boot', cls: 'right-[-8%] top-[34%]', color: 'text-emerald-500', delay: 1.2 },
-  { icon: SiMongodb, label: 'MongoDB', cls: 'left-[-10%] top-[52%]', color: 'text-green-600', delay: 2.1 },
-  { icon: SiTailwindcss, label: 'Tailwind', cls: 'right-[-4%] top-[6%]', color: 'text-cyan-500', delay: 0.6 },
+  { icon: SiFastapi, label: 'FastAPI', cls: 'right-[-8%] top-[34%]', color: 'text-teal-500', delay: 1.2 },
+  { icon: SiPython, label: 'ML · Python', cls: 'left-[-10%] top-[52%]', color: 'text-amber-500', delay: 2.1 },
+  { icon: SiNextdotjs, label: 'Next.js', cls: 'right-[-4%] top-[6%]', color: 'text-slate-900 dark:text-white', delay: 0.6 },
 ];
 
 function Portrait() {
@@ -208,7 +208,14 @@ export default function Hero() {
           <motion.p {...fade(0.6)} className="mt-5 font-display text-[clamp(1.25rem,2.1vw,2.1rem)] font-semibold">
             <RotatingRole />
           </motion.p>
-          <motion.p {...fade(0.7)} className="mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg xl:text-xl dark:text-slate-400">
+          <motion.ul {...fade(0.65)} className="mt-4 flex flex-wrap gap-2" aria-label="Headline">
+            {profile.headline.map((h) => (
+              <li key={h} className="rounded-full border border-slate-200 bg-white/70 px-3.5 py-1.5 text-xs font-semibold text-slate-700 backdrop-blur sm:text-sm dark:border-white/10 dark:bg-white/5 dark:text-slate-300">
+                {h}
+              </li>
+            ))}
+          </motion.ul>
+          <motion.p {...fade(0.7)} className="mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg xl:text-xl dark:text-slate-400">
             {profile.tagline}
           </motion.p>
 

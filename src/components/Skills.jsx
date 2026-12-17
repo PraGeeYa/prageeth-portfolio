@@ -6,8 +6,8 @@ export default function Skills() {
   return (
     <section id="skills" className="py-20 md:py-32">
       <div className="container-x">
-        <SectionHeading eyebrow="Skills" title="My technical toolkit">
-          The languages, frameworks and tools I use to take ideas from a sketch in Figma to a deployed application.
+        <SectionHeading eyebrow="Skills" title={<>Tech stack &amp; <span className="text-gradient">tools</span></>}>
+          Frameworks, languages and platforms I use to ship full-stack apps, ML pipelines and cloud deployments.
         </SectionHeading>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {skills.map((group, i) => (
