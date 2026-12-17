@@ -105,7 +105,9 @@ export const featured = [
     desc: 'Full-stack website for a concrete products business in Hadungamuwa, Matale — product catalogue of blocks, paving, rings, pipes and posts, online ordering, quote requests and a block calculator, with an admin dashboard.',
     highlights: ['Online orders & quote requests', 'Block quantity calculator', 'Admin dashboard with charts', 'JWT-secured REST API'],
     tech: ['React', 'Tailwind CSS', 'Recharts', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+    image: '/projects/weerasekara.jpg',
     links: {
+      live: 'https://weerasekara-concret.vercel.app',
       frontend: 'https://github.com/PraGeeYa/weerasekara-frontend',
       backend: 'https://github.com/PraGeeYa/weerasekara-backend',
     },
