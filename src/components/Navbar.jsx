@@ -27,7 +27,7 @@ export default function Navbar() {
           : 'border-b border-transparent'
       }`}
     >
-      <nav className="container-x flex h-16 items-center justify-between md:h-18" aria-label="Main">
+      <nav className="container-x flex h-16 items-center justify-between lg:h-20" aria-label="Main">
         <a href="#top" className="group flex items-center gap-2.5 font-display text-lg font-bold" onClick={() => setOpen(false)}>
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-sky-500 text-sm font-extrabold text-white shadow-md shadow-brand-600/30 transition-transform group-hover:rotate-6">
             PW

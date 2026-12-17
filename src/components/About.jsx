@@ -11,8 +11,8 @@ const highlights = [
 
 export default function About() {
   return (
-    <section id="about" className="py-20 md:py-28">
-      <div className="container-x grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+    <section id="about" className="py-20 md:py-32">
+      <div className="container-x grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 xl:gap-28">
         <Reveal className="relative mx-auto w-full max-w-sm lg:max-w-none">
           <div className="absolute -inset-3 -z-10 rotate-3 rounded-[2rem] bg-gradient-to-br from-brand-500/30 to-sky-400/30 blur-sm" />
           <img

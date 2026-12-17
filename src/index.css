@@ -19,19 +19,49 @@
   --color-ink-900: #0b1120;
   --color-ink-800: #121a2e;
   --color-ink-700: #1c2640;
+
+  --animate-blob: blob 18s ease-in-out infinite;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-shine: shine 6s linear infinite;
+
+  @keyframes blob {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(6vw, -4vh) scale(1.12); }
+    66% { transform: translate(-4vw, 5vh) scale(0.92); }
+  }
+  @keyframes marquee {
+    to { transform: translateX(-100%); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes shine {
+    to { background-position: 200% center; }
+  }
 }
 
 @layer base {
   html {
+    @apply bg-slate-50 dark:bg-ink-950;
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
   }
+  /* scale the whole UI up on large and ultra-wide displays */
+  @media (min-width: 1920px) {
+    html { font-size: 112.5%; }
+  }
+  @media (min-width: 2400px) {
+    html { font-size: 131.25%; }
+  }
   body {
-    @apply bg-slate-50 text-slate-900 font-sans antialiased dark:bg-ink-950 dark:text-slate-100;
+    @apply text-slate-900 font-sans antialiased dark:text-slate-100;
     overflow-x: hidden;
   }
   section[id] {
-    scroll-margin-top: 5.5rem;
+    scroll-margin-top: 4.5rem;
   }
   ::selection {
     @apply bg-brand-600 text-white;
@@ -45,7 +75,30 @@
 }
 
 @utility container-x {
-  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12 2xl:max-w-[1520px];
+}
+@utility animation-delay-2 {
+  animation-delay: -6s;
+}
+@utility animation-delay-4 {
+  animation-delay: -12s;
+}
+@utility spotlight {
+  position: relative;
+  isolation: isolate;
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.3s;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(59 102 245 / 0.14), transparent 45%);
+  }
+  &:hover::before {
+    opacity: 1;
+  }
 }
 @utility card {
   @apply rounded-2xl border border-slate-200/80 bg-white/80 backdrop-blur-sm shadow-sm
@@ -72,8 +125,10 @@
     dark:border-white/10 dark:bg-white/5 dark:text-slate-300 dark:hover:border-brand-400 dark:hover:text-brand-300;
 }
 @utility text-gradient {
-  @apply bg-gradient-to-r from-brand-600 via-sky-500 to-indigo-500 bg-clip-text text-transparent
-    dark:from-brand-400 dark:via-sky-300 dark:to-indigo-300;
+  @apply bg-gradient-to-r from-brand-600 via-sky-500 to-brand-600 bg-clip-text text-transparent
+    dark:from-brand-400 dark:via-sky-300 dark:to-brand-400;
+  background-size: 200% auto;
+  animation: var(--animate-shine);
 }
 @utility bg-grid {
   background-image:

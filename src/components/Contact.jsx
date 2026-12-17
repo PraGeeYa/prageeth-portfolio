@@ -23,10 +23,10 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 md:py-28">
+    <section id="contact" className="py-20 md:py-32">
       <div className="container-x">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2rem] bg-ink-900 px-6 py-14 text-white sm:px-12 md:py-20">
+          <div className="relative overflow-hidden rounded-[2rem] bg-ink-900 bg-[radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.08)_1px,transparent_0)] [background-size:28px_28px] px-6 py-14 text-white sm:px-12 md:py-20 xl:px-20 xl:py-28">
             <div className="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-brand-600/40 blur-[100px]" />
             <div className="pointer-events-none absolute -bottom-24 -right-16 h-80 w-80 rounded-full bg-sky-500/30 blur-[100px]" />
 
@@ -35,7 +35,7 @@ export default function Contact() {
                 <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-semibold">
                   <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" /> Open to new projects
                 </p>
-                <h2 className="font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+                <h2 className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-bold leading-[1.05] tracking-tight">
                   Have a project in mind? <span className="text-brand-300">Let's talk.</span>
                 </h2>
                 <p className="mt-5 max-w-md text-base leading-relaxed text-slate-300">
