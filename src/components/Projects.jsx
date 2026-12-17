@@ -4,6 +4,7 @@ import { FiArrowUpRight, FiGithub, FiGlobe, FiSmartphone, FiStar } from 'react-i
 import { IoGameControllerOutline } from 'react-icons/io5';
 import { profile, projects } from '../data/portfolio';
 import { Reveal, SectionHeading } from './ui';
+import { spotlightMove } from './hooks';
 
 const covers = {
   Web: { icon: FiGlobe, bg: 'from-brand-500 to-sky-500' },
@@ -30,9 +31,10 @@ function ProjectCard({ p }) {
       href={p.link}
       target="_blank"
       rel="noreferrer"
-      className="card group flex h-full flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-2xl hover:shadow-brand-900/10 dark:hover:border-brand-500/40"
+      onMouseMove={spotlightMove}
+      className="card spotlight group flex h-full flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-300 hover:shadow-2xl hover:shadow-brand-900/10 dark:hover:border-brand-500/40"
     >
-      <div className={`relative h-44 overflow-hidden bg-gradient-to-br ${cover.bg}`}>
+      <div className={`relative h-44 overflow-hidden 2xl:h-52 bg-gradient-to-br ${cover.bg}`}>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_0%,rgba(255,255,255,0.35),transparent_50%)]" />
         <span className="absolute -bottom-4 right-3 select-none font-display text-[6rem] font-bold leading-none text-white/20 transition-transform duration-500 group-hover:-translate-y-2 group-hover:scale-105">
           {initials(p.name)}
@@ -68,7 +70,7 @@ export default function Projects() {
   const shown = filter === 'All' ? projects : projects.filter((p) => p.category === filter);
 
   return (
-    <section id="work" className="py-20 md:py-28">
+    <section id="work" className="py-20 md:py-32">
       <div className="container-x">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading eyebrow="Selected work" title="Projects I've built">
@@ -103,7 +105,7 @@ export default function Projects() {
           })}
         </div>
 
-        <motion.ul layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <motion.ul layout className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 2xl:gap-8">
           <AnimatePresence mode="popLayout">
             {shown.map((p) => (
               <motion.li

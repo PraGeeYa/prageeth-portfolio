@@ -4,7 +4,7 @@ import { Reveal, SectionHeading } from './ui';
 
 export default function Journey() {
   return (
-    <section id="journey" className="py-20 md:py-28">
+    <section id="journey" className="py-20 md:py-32">
       <div className="container-x">
         <SectionHeading eyebrow="Journey" title="Experience & education" />
 

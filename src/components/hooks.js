@@ -25,6 +25,7 @@ export function useActiveSection(ids) {
     const obs = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => e.isIntersecting && setActive(e.target.id));
+        if (window.scrollY < window.innerHeight * 0.5) setActive('');
       },
       { rootMargin: '-45% 0px -50% 0px' },
     );
@@ -43,4 +44,11 @@ export function useScrolled(offset = 12) {
     return () => window.removeEventListener('scroll', onScroll);
   }, [offset]);
   return scrolled;
+}
+
+// Sets --mx / --my on the hovered element (used by the `spotlight` utility)
+export function spotlightMove(e) {
+  const r = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.style.setProperty('--mx', `${e.clientX - r.left}px`);
+  e.currentTarget.style.setProperty('--my', `${e.clientY - r.top}px`);
 }

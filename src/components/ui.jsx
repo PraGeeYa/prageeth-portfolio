@@ -38,13 +38,13 @@ export function Reveal({ children, delay = 0, y = 24, className = '', as = 'div'
 
 export function SectionHeading({ eyebrow, title, children }) {
   return (
-    <Reveal className="mb-12 max-w-2xl">
+    <Reveal className="mb-12 max-w-3xl lg:mb-16">
       <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-brand-600 dark:text-brand-400">
         <span className="h-px w-8 bg-current" />
         {eyebrow}
       </p>
-      <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">{title}</h2>
-      {children && <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-400">{children}</p>}
+      <h2 className="font-display text-[clamp(2rem,4.6vw,4.25rem)] font-bold leading-[1.05] tracking-tight">{title}</h2>
+      {children && <p className="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-400">{children}</p>}
     </Reveal>
   );
 }
