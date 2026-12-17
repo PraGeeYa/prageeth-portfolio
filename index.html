@@ -3,24 +3,30 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Prageeth Weerasekara | Portfolio</title>
-    
-    <!-- Tailwind CDN (Meken thama install nokara wada karanne) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Ube Blue Theme Colors Tika -->
+    <title>Prageeth Weerasekara — Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Prageeth Weerasekara, a full-stack developer from Colombo, Sri Lanka building modern web applications with React, Spring Boot and the MERN stack." />
+    <meta name="author" content="Prageeth Weerasekara" />
+    <meta name="theme-color" content="#070b16" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Prageeth Weerasekara — Full-Stack Developer" />
+    <meta property="og:description" content="React, Spring Boot & MERN developer. Projects, skills and contact." />
+    <meta property="og:image" content="/PraGeeYa.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/prageeth.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              primary: "#0a192f", // Dark Navy Blue background
-              secondary: "#64ffda", // Neon/Cyan accent color
-              glass: "rgba(255, 255, 255, 0.05)", // Glassmorphism effect
-            }
+      // Apply saved / system theme before first paint (prevents flash)
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
           }
-        }
-      }
+        } catch (e) {}
+      })();
     </script>
   </head>
   <body>
