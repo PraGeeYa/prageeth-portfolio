@@ -4,11 +4,10 @@ export const profile = {
   name: 'Prageeth Weerasekara',
   firstName: 'Prageeth',
   role: 'Full-Stack Developer',
-  roles: ['Full-Stack Developer', 'React & Spring Boot Engineer', 'MERN Stack Developer', 'IT Undergraduate @ SLIIT'],
+  headline: ['Full-Stack Developer', 'IT Undergraduate at SLIIT', 'ML & Cloud Enthusiast'],
+  roles: ['Full-Stack Developer', 'ML & Cloud Enthusiast', 'React · Next.js · FastAPI', 'IT Undergraduate @ SLIIT'],
   tagline:
-    'I design and build fast, reliable web applications — from clean, responsive interfaces to robust APIs and databases.',
-  summary:
-    'Committed IT undergraduate with a passion for designing and developing high-performing, adaptable systems. Skilled in web application development with an emphasis on modern, robust solutions. I enjoy optimizing code, automating processes and improving the experience of the people who use what I build. I work well under pressure, thrive in teams, and love collaborating with energetic people to spark creativity and progress.',
+    'Building scalable web applications, intelligent ML pipelines, and clean digital experiences from Sri Lanka.',
   location: 'Colombo, Sri Lanka',
   email: 'prageeth.kweerasekara@gmail.com',
   phone: '+94 76 718 4605',
@@ -22,102 +21,198 @@ export const profile = {
 };
 
 export const status = [
-  { label: 'Working at', value: 'Capital Maharaja Group', icon: 'briefcase' },
-  { label: 'Studying at', value: 'SLIIT — Year 3, Semester 2', icon: 'book' },
+  { label: 'Working at', value: 'ICC', icon: 'briefcase' },
+  { label: 'Studying at', value: 'SLIIT — 4th Year, BSc IT', icon: 'book' },
   { label: 'Based in', value: 'Colombo, Sri Lanka', icon: 'pin' },
 ];
 
 export const stats = [
-  { value: '8+', label: 'Projects built' },
-  { value: '10+', label: 'Languages & frameworks' },
-  { value: '3', label: 'Certifications' },
+  { value: '15+', label: 'Projects built' },
+  { value: '6', label: 'Month internship' },
+  { value: '4th', label: 'Year at SLIIT' },
 ];
+
+// "Who am I?" points
+export const about = [
+  {
+    icon: 'book',
+    title: '4th-year IT undergraduate',
+    text: 'BSc (Hons) in Information Technology at the Sri Lanka Institute of Information Technology (SLIIT), Malabe.',
+  },
+  {
+    icon: 'briefcase',
+    title: 'Working at ICC',
+    text: 'Managing corporate domain administration and executive tracking systems.',
+  },
+  {
+    icon: 'award',
+    title: 'Former trainee at Capital Maharaja Group',
+    text: 'Software Development Trainee in Group IT — worked on the MIM Student Portal and the Kevilton Smart Home App.',
+  },
+  {
+    icon: 'target',
+    title: 'Current focus',
+    text: 'Full-stack web development, machine learning workflows and web security.',
+  },
+];
+
+export const focus = ['Full-Stack Web Development', 'Machine Learning Workflows', 'Web Security', 'Cloud & DevOps'];
 
 export const skills = [
-  { category: 'Languages', icon: 'code', items: ['Java', 'JavaScript', 'Python', 'C++', 'C', 'PHP', 'Kotlin', 'SQL'] },
-  { category: 'Frontend', icon: 'layout', items: ['React.js', 'Tailwind CSS', 'MUI', 'Bootstrap', 'HTML5', 'CSS3'] },
-  { category: 'Backend', icon: 'server', items: ['Spring Boot', 'Node.js', 'Express.js', 'REST APIs'] },
-  { category: 'Databases', icon: 'database', items: ['MySQL', 'MongoDB', 'PostgreSQL'] },
-  { category: 'Systems & Servers', icon: 'cpu', items: ['Debian', 'VMware', 'VirtualBox', 'DNS / DHCP'] },
-  { category: 'Tools', icon: 'tool', items: ['Git', 'GitHub', 'Figma', 'Android Studio', 'Maven'] },
+  { category: 'Frontend', icon: 'layout', items: ['React', 'Next.js', 'Tailwind CSS', 'JavaScript', 'HTML5 / CSS3'] },
+  { category: 'Backend & Languages', icon: 'server', items: ['Python', 'FastAPI', 'Spring Boot', 'Node.js', 'Express', 'Kotlin', 'Java'] },
+  { category: 'Databases', icon: 'database', items: ['MongoDB', 'MySQL', 'Mongoose'] },
+  { category: 'Machine Learning', icon: 'cpu', items: ['LightGBM', 'SHAP', 'pandas', 'joblib'] },
+  { category: 'Cloud & DevOps', icon: 'cloud', items: ['AWS', 'AWS CloudFormation (YAML)', 'Vercel', 'Git', 'GitHub'] },
+  { category: 'Tools & Design', icon: 'tool', items: ['Figma', 'VS Code', 'Android Studio', 'JavaFX', 'LibGDX'] },
 ];
 
-// category: used by the project filter
+/*
+  Featured projects (shown large).
+  image: optional screenshot in /public/projects — falls back to a designed cover.
+  links: any of { live, code, frontend, backend }
+*/
+export const featured = [
+  {
+    name: 'Comfort Sense',
+    kind: 'Final-Year Research Project',
+    year: '2026',
+    accent: 'from-orange-500 via-rose-500 to-fuchsia-600',
+    icon: 'thermo',
+    desc: 'A research platform and thermal-comfort pipeline: sensor nodes stream readings into a FastAPI service, a LightGBM model predicts comfort and SHAP explains every prediction — all surfaced in a real-time analytics dashboard.',
+    highlights: ['Real-time analytics dashboard', 'Explainable ML with SHAP', 'Sensor node setup guide', 'Light & dark themes'],
+    tech: ['Next.js', 'React', 'Tailwind CSS', 'Python', 'FastAPI', 'LightGBM', 'SHAP'],
+    links: {},
+  },
+  {
+    name: 'EduJourney',
+    kind: 'Smart Classroom System',
+    year: '2026',
+    accent: 'from-brand-500 via-sky-500 to-cyan-400',
+    icon: 'school',
+    image: '/projects/edujourney.jpg',
+    desc: 'Classroom management app for one primary teacher who follows the same class from Grade 3 to Grade 5 — students, marks, attendance, Sinhala lesson plans, scholarship prep and PDF/Excel reports, with a Sinhala/English interface.',
+    highlights: ['Sinhala / English UI', 'Marks, attendance & progress charts', 'PDF report cards & Excel import/export', 'Grade promotion & backup/restore'],
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express', 'MongoDB Atlas'],
+    links: { live: 'https://edujourney-opal.vercel.app', code: 'https://github.com/PraGeeYa/EduJourney' },
+  },
+  {
+    name: 'Weerasekara Concrete Work',
+    kind: 'Business Website & Ordering',
+    year: '2026',
+    accent: 'from-slate-700 via-slate-600 to-amber-500',
+    icon: 'building',
+    desc: 'Full-stack website for a concrete products business in Hadungamuwa, Matale — product catalogue of blocks, paving, rings, pipes and posts, online ordering, quote requests and a block calculator, with an admin dashboard.',
+    highlights: ['Online orders & quote requests', 'Block quantity calculator', 'Admin dashboard with charts', 'JWT-secured REST API'],
+    tech: ['React', 'Tailwind CSS', 'Recharts', 'Node.js', 'Express', 'MongoDB', 'JWT'],
+    links: {
+      frontend: 'https://github.com/PraGeeYa/weerasekara-frontend',
+      backend: 'https://github.com/PraGeeYa/weerasekara-backend',
+    },
+  },
+  {
+    name: 'MIM Student Portal & Kevilton Smart Home App',
+    kind: 'Internship · Capital Maharaja Group',
+    year: '6 months',
+    accent: 'from-emerald-500 via-teal-500 to-sky-600',
+    icon: 'home',
+    desc: 'Contributed to enterprise web and smart-home application development during a six-month Software Development Trainee role in Group IT at The Capital Maharaja Group.',
+    highlights: ['Enterprise student portal', 'Smart-home mobile app', 'Team-based delivery in Group IT'],
+    tech: ['Web', 'Mobile', 'Enterprise'],
+    links: {},
+  },
+];
+
+// Other projects (compact cards, filterable)
 export const projects = [
+  {
+    name: '2D Top-Down Car Game',
+    category: 'Game',
+    desc: 'Interactive top-down car game with a continuous game loop, player controls and score tracking.',
+    tech: ['Kotlin', 'JavaFX', 'LibGDX'],
+    links: { code: 'https://github.com/PraGeeYa/Simple-sample-game' },
+  },
+  {
+    name: 'Personal Portfolio',
+    category: 'Web',
+    desc: 'This site — a clean, responsive developer portfolio with a crisp white-and-blue interface, dark mode and animations.',
+    tech: ['React', 'Tailwind CSS', 'Framer Motion'],
+    links: { live: 'https://prageeth-portfolio-ten.vercel.app', code: 'https://github.com/PraGeeYa/prageeth-portfolio' },
+  },
   {
     name: 'DriveEase',
     category: 'Web',
-    featured: true,
-    desc: 'Luxury car rental platform with a polished booking flow, vehicle catalogue and admin management, built for a seamless rental experience.',
+    desc: 'Luxury car rental platform with a polished booking flow, vehicle catalogue and admin management.',
     tech: ['React', 'Spring Boot', 'MySQL'],
-    link: 'https://github.com/PraGeeYa/Drive-ease',
+    links: { code: 'https://github.com/PraGeeYa/Drive-ease' },
   },
   {
-    name: 'AuraLive — Smart Campus',
+    name: 'Smart Campus Operations Hub',
     category: 'Web',
-    featured: true,
-    desc: 'Hostel management system for a smart campus. As lead developer I built complaint handling and maintenance tracking end to end.',
+    desc: 'Campus operations hub built for the IT3030 Programming Applications and Frameworks module.',
+    tech: ['React', 'Spring Boot'],
+    links: { code: 'https://github.com/PraGeeYa/it3030-paf-2026-smart-campus' },
+  },
+  {
+    name: 'AuraLive — Hostel Management',
+    category: 'Web',
+    desc: 'Smart campus hostel management system with complaint handling and maintenance tracking.',
     tech: ['MongoDB', 'Express', 'React', 'Node.js'],
-    link: 'https://github.com/Nethna-Oshad/AuraLive-Hostel-Management',
+    links: { code: 'https://github.com/Nethna-Oshad/AuraLive-Hostel-Management' },
   },
   {
     name: 'THE Fresh Bakery',
     category: 'Web',
-    desc: 'Bakery management system that automates retail operations — products, orders and stock — in one dashboard.',
+    desc: 'Bakery management system that automates retail operations — products, orders and stock.',
     tech: ['React', 'Spring Boot'],
-    link: 'https://github.com/PraGeeYa/THE-Fresh-Bakery-',
-  },
-  {
-    name: 'Weerasekara Concrete',
-    category: 'Web',
-    desc: 'Business website and branding for a structural design and concrete works company, fully responsive across devices.',
-    tech: ['React', 'Tailwind CSS'],
-    link: 'https://github.com/PraGeeYa/Weerasekara_concrete_work',
+    links: { code: 'https://github.com/PraGeeYa/THE-Fresh-Bakery-' },
   },
   {
     name: 'TravelHub',
     category: 'Web',
-    desc: 'Travel management system to explore packages, manage bookings and profiles, with secure auth, role-based access and an admin dashboard.',
+    desc: 'Travel management system with packages, bookings, role-based access and an admin dashboard.',
     tech: ['PHP', 'MySQL', 'Bootstrap'],
-    link: 'https://github.com/PraGeeYa/TravelHub',
+    links: { code: 'https://github.com/PraGeeYa/TravelHub' },
   },
   {
     name: 'Event Reminder',
     category: 'Web',
-    desc: 'MERN application to create, update and track events with reminders, calendar integration and a simple dashboard.',
+    desc: 'MERN app to create, update and track events with reminders and calendar integration.',
     tech: ['React', 'Node.js', 'Express', 'MongoDB'],
-    link: 'https://github.com/PraGeeYa/Event-Reminder-',
+    links: { code: 'https://github.com/PraGeeYa/Event-Reminder-' },
   },
   {
     name: 'Finance Tracker',
     category: 'Mobile',
-    desc: 'Native Android app to track expenses, set budgets and visualise spending with intuitive dashboards.',
+    desc: 'Native Android app to track expenses, set budgets and visualise spending.',
     tech: ['Kotlin', 'Android Studio'],
-    link: 'https://github.com/PraGeeYa/Financial-tracker',
-  },
-  {
-    name: 'Simple 2D Car Game',
-    category: 'Game',
-    desc: 'Top-down 2D car game with a continuous game loop, player controls and score tracking — built to be extended with levels and power-ups.',
-    tech: ['Kotlin', 'JavaFX'],
-    link: 'https://github.com/PraGeeYa/Simple-sample-game',
+    links: { code: 'https://github.com/PraGeeYa/Financial-tracker' },
   },
 ];
 
 export const journey = [
   {
     type: 'Experience',
-    title: 'Full-Stack Web Developer',
-    org: 'Capital Maharaja Group',
+    title: 'Domain Administration & Executive Tracking',
+    org: 'ICC',
     period: 'Present',
-    desc: 'Building and maintaining web applications across the stack — UI, APIs and data.',
+    desc: 'Managing corporate domain administration and executive tracking systems.',
+    current: true,
+  },
+  {
+    type: 'Experience',
+    title: 'Software Development Trainee — Group IT',
+    org: 'The Capital Maharaja Group',
+    period: '6-month training',
+    desc: 'Worked on the MIM Student Portal and the Kevilton Smart Home App as part of the Group IT development team.',
   },
   {
     type: 'Education',
-    title: 'B.Sc (Hons) in Information Technology',
+    title: 'BSc (Hons) in Information Technology',
     org: 'Sri Lanka Institute of Information Technology (SLIIT), Malabe',
-    period: 'May 2023 — Present',
-    desc: 'Currently in Year 3, Semester 2.',
+    period: '2023 — Present',
+    desc: 'Currently in 4th year. Final-year research: Comfort Sense.',
+    current: true,
   },
   {
     type: 'Education',
@@ -151,8 +246,8 @@ export const certifications = [
 
 export const navLinks = [
   { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
   { id: 'work', label: 'Work' },
-  { id: 'journey', label: 'Journey' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'journey', label: 'Experience' },
   { id: 'contact', label: 'Contact' },
 ];

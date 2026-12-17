@@ -6,7 +6,7 @@ export default function Journey() {
   return (
     <section id="journey" className="py-20 md:py-32">
       <div className="container-x">
-        <SectionHeading eyebrow="Journey" title="Experience & education" />
+        <SectionHeading eyebrow="Experience" title={<>Experience &amp; <span className="text-gradient">education</span></>} />
 
         <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
           <ol className="relative space-y-6 border-l-2 border-slate-200 pl-8 dark:border-white/10">
@@ -14,7 +14,7 @@ export default function Journey() {
               const work = j.type === 'Experience';
               const I = work ? FiBriefcase : FiBookOpen;
               return (
-                <Reveal as="li" key={j.title} delay={i * 0.08} className="relative">
+                <Reveal as="li" key={j.title + j.org} delay={i * 0.08} className="relative">
                   <span
                     className={`absolute -left-[3.05rem] top-5 grid h-9 w-9 place-items-center rounded-full border-4 border-slate-50 text-white dark:border-ink-950 ${
                       work ? 'bg-brand-600' : 'bg-emerald-500'
@@ -24,6 +24,11 @@ export default function Journey() {
                   </span>
                   <div className="card p-6 transition-colors hover:border-brand-300 dark:hover:border-brand-500/40">
                     <div className="mb-2 flex flex-wrap items-center gap-2">
+                      {j.current && (
+                        <span className="inline-flex items-center gap-1.5 rounded-md bg-emerald-500/10 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">
+                          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" /> Now
+                        </span>
+                      )}
                       <span
                         className={`rounded-md px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider ${
                           work

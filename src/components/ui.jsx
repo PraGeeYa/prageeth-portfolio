@@ -1,22 +1,34 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import {
-  FiBookOpen, FiBriefcase, FiCode, FiCpu, FiDatabase, FiLayout, FiMapPin, FiServer, FiTool,
-} from 'react-icons/fi';
+  LuAward, LuBookOpen, LuBriefcase, LuBuilding2, LuCloud, LuCode, LuCpu, LuDatabase, LuGamepad2, LuGlobe,
+  LuGraduationCap, LuHousePlug, LuLayoutDashboard, LuMapPin, LuServer, LuSmartphone, LuTarget,
+  LuThermometerSun, LuWrench,
+} from 'react-icons/lu';
 
 const icons = {
-  briefcase: FiBriefcase,
-  book: FiBookOpen,
-  pin: FiMapPin,
-  code: FiCode,
-  layout: FiLayout,
-  server: FiServer,
-  database: FiDatabase,
-  cpu: FiCpu,
-  tool: FiTool,
+  briefcase: LuBriefcase,
+  book: LuGraduationCap,
+  pin: LuMapPin,
+  code: LuCode,
+  layout: LuLayoutDashboard,
+  server: LuServer,
+  database: LuDatabase,
+  cpu: LuCpu,
+  tool: LuWrench,
+  cloud: LuCloud,
+  award: LuAward,
+  target: LuTarget,
+  thermo: LuThermometerSun,
+  school: LuBookOpen,
+  building: LuBuilding2,
+  home: LuHousePlug,
+  web: LuGlobe,
+  mobile: LuSmartphone,
+  game: LuGamepad2,
 };
 
 export function Icon({ name, ...props }) {
-  const C = icons[name] ?? FiCode;
+  const C = icons[name] ?? LuCode;
   return <C aria-hidden="true" {...props} />;
 }
 
@@ -29,18 +41,18 @@ export function Reveal({ children, delay = 0, y = 24, className = '', as = 'div'
       initial={reduce ? false : { opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.6, delay, ease: [0.16, 1, 0.3, 1] }}
+      transition={{ duration: 0.7, delay, ease: [0.16, 1, 0.3, 1] }}
     >
       {children}
     </M>
   );
 }
 
-export function SectionHeading({ eyebrow, title, children }) {
+export function SectionHeading({ eyebrow, title, children, center = false }) {
   return (
-    <Reveal className="mb-12 max-w-3xl lg:mb-16">
-      <p className="mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-brand-600 dark:text-brand-400">
-        <span className="h-px w-8 bg-current" />
+    <Reveal className={`mb-12 max-w-3xl lg:mb-16 ${center ? 'mx-auto text-center' : ''}`}>
+      <p className={`mb-4 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50/80 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.18em] text-brand-700 dark:border-brand-500/30 dark:bg-brand-500/10 dark:text-brand-300`}>
+        <span className="h-1.5 w-1.5 rounded-full bg-current" />
         {eyebrow}
       </p>
       <h2 className="font-display text-[clamp(2rem,4.6vw,4.25rem)] font-bold leading-[1.05] tracking-tight">{title}</h2>
