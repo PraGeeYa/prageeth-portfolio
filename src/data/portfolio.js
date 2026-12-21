@@ -12,6 +12,12 @@ export const profile = {
   email: 'prageeth.kweerasekara@gmail.com',
   phone: '+94 76 718 4605',
   phoneHref: 'tel:+94767184605',
+  // WhatsApp chat link with a pre-filled message (edit the text below to change it)
+  whatsappMessage:
+    "Hi Prageeth! 👋 I visited your portfolio and I'd like to get in touch with you about a project / opportunity.",
+  get whatsapp() {
+    return `https://wa.me/94767184605?text=${encodeURIComponent(this.whatsappMessage)}`;
+  },
   github: 'https://github.com/PraGeeYa',
   linkedin: 'https://www.linkedin.com/in/prageeth-weersekara-6a89a0213',
   cv: '/cv.pdf',

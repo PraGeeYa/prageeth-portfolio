@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { FiArrowUpRight, FiCheck, FiCopy, FiGithub, FiLinkedin, FiMail, FiMapPin, FiPhone } from 'react-icons/fi';
+import { FiArrowUpRight, FiCheck, FiCopy, FiGithub, FiLinkedin, FiMail, FiMapPin } from 'react-icons/fi';
+import { FaWhatsapp } from 'react-icons/fa';
 import { profile } from '../data/portfolio';
 import { Reveal } from './ui';
 
@@ -17,7 +18,7 @@ export default function Contact() {
 
   const items = [
     { icon: FiMail, label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
-    { icon: FiPhone, label: 'Phone', value: profile.phone, href: profile.phoneHref },
+    { icon: FaWhatsapp, label: 'WhatsApp', value: profile.phone, href: profile.whatsapp, external: true },
     { icon: FiLinkedin, label: 'LinkedIn', value: 'Prageeth Weerasekara', href: profile.linkedin, external: true },
     { icon: FiGithub, label: 'GitHub', value: '@PraGeeYa', href: profile.github, external: true },
   ];
@@ -44,6 +45,9 @@ export default function Contact() {
                 <div className="mt-8 flex flex-wrap gap-3">
                   <a href={`mailto:${profile.email}`} className="btn bg-white text-slate-900 hover:bg-brand-50">
                     <FiMail /> Send an email
+                  </a>
+                  <a href={profile.whatsapp} target="_blank" rel="noreferrer" className="btn bg-[#25D366] text-white shadow-lg shadow-[#25D366]/25 hover:bg-[#1ebe5b]">
+                    <FaWhatsapp className="text-lg" /> Chat on WhatsApp
                   </a>
                   <button onClick={copy} className="btn border border-white/20 text-white hover:bg-white/10" aria-live="polite">
                     {copied ? <><FiCheck /> Copied!</> : <><FiCopy /> Copy email</>}

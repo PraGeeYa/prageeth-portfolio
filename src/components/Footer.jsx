@@ -1,6 +1,7 @@
 import { FiArrowUp, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import { navLinks, profile } from '../data/portfolio';
 import Logo from './Logo';
+import { FaWhatsapp } from 'react-icons/fa';
 
 export default function Footer() {
   return (
@@ -23,6 +24,7 @@ export default function Footer() {
           <a href={profile.github} target="_blank" rel="noreferrer" className="icon-btn" aria-label="GitHub"><FiGithub /></a>
           <a href={profile.linkedin} target="_blank" rel="noreferrer" className="icon-btn" aria-label="LinkedIn"><FiLinkedin /></a>
           <a href={`mailto:${profile.email}`} className="icon-btn" aria-label="Email"><FiMail /></a>
+          <a href={profile.whatsapp} target="_blank" rel="noreferrer" className="icon-btn hover:!border-[#25D366] hover:!text-[#25D366]" aria-label="WhatsApp"><FaWhatsapp /></a>
           <a href="#top" className="icon-btn" aria-label="Back to top"><FiArrowUp /></a>
         </div>
       </div>
