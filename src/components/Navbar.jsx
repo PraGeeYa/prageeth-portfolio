@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { FiDownload, FiMenu, FiMoon, FiSun, FiX } from 'react-icons/fi';
 import { navLinks, profile } from '../data/portfolio';
 import { useActiveSection, useScrolled, useTheme } from './hooks';
+import Logo from './Logo';
 
 const ids = navLinks.map((l) => l.id);
 
@@ -28,14 +29,8 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-x flex h-16 items-center justify-between lg:h-20" aria-label="Main">
-        <a href="#top" className="group flex items-center gap-2.5 font-display text-lg font-bold" onClick={() => setOpen(false)}>
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-sky-500 text-sm font-extrabold text-white shadow-md shadow-brand-600/30 transition-transform group-hover:rotate-6">
-            PW
-          </span>
-          <span className="hidden sm:inline">
-            {profile.firstName}
-            <span className="text-brand-600 dark:text-brand-400">.</span>
-          </span>
+        <a href="#top" aria-label="Prageeth Weerasekara — home" onClick={() => setOpen(false)}>
+          <Logo nameClass="hidden sm:inline md:hidden xl:inline" />
         </a>
 
         <ul className="hidden items-center gap-1 rounded-full border border-slate-200/80 bg-white/70 p-1 text-sm font-medium shadow-sm backdrop-blur md:flex dark:border-white/10 dark:bg-white/5">
