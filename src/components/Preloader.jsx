@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { profile } from '../data/portfolio';
+import { LogoMark } from './Logo';
 
 const ASSETS = [profile.photo, profile.photoAlt];
 const MIN_TIME = 2200; // ms the counter takes to reach 100%
@@ -73,9 +74,7 @@ export default function Preloader({ onDone }) {
 
       <div className="relative flex items-center justify-between text-xs font-semibold uppercase tracking-[0.25em] text-slate-400">
         <span className="flex items-center gap-3">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-sky-500 text-sm font-extrabold tracking-normal text-white">
-            PW
-          </span>
+          <LogoMark onDark className="h-10 w-auto" />
           Portfolio
         </span>
         <span className="hidden sm:inline">{new Date().getFullYear()}</span>
