@@ -38,7 +38,7 @@ export default function Journey() {
                       >
                         {j.type}
                       </span>
-                      <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">{j.period}</span>
+                      {j.period && <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">{j.period}</span>}
                     </div>
                     <h3 className="font-display text-xl font-semibold">{j.title}</h3>
                     <p className="mt-1 text-sm font-medium text-slate-700 dark:text-slate-300">{j.org}</p>

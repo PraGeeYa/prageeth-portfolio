@@ -207,6 +207,12 @@ export const journey = [
     desc: 'Worked on the MIM Student Portal and the Kevilton Smart Home App as part of the Group IT development team.',
   },
   {
+    type: 'Experience',
+    title: 'Trainee IT Technician',
+    org: 'SDTI Campus — Skill Development & Training International Institute, Sri Lanka',
+    desc: 'Worked as a Trainee IT Technician at SDTI Campus.',
+  },
+  {
     type: 'Education',
     title: 'BSc (Hons) in Information Technology',
     org: 'Sri Lanka Institute of Information Technology (SLIIT), Malabe',
