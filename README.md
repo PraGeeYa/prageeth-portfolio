@@ -11,7 +11,7 @@ Personal portfolio built with **React 19**, **Vite**, **Tailwind CSS v4** and **
 
 ## Edit the content
 All text, projects, skills, links and education live in **`src/data/portfolio.js`** — update that one file to change the site.
-Images and the CV are in `public/` (`prageeth.png`, `PraGeeYa.jpeg`, `cv.pdf`).
+Images and the CV are in `public/` (`prageeth.png`, `PraGeeYa.jpeg`, `Prageeth_Weerasekara_CV.pdf`).
 
 ## Run locally
 ```bash

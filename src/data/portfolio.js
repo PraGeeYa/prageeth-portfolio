@@ -20,7 +20,7 @@ export const profile = {
   },
   github: 'https://github.com/PraGeeYa',
   linkedin: 'https://www.linkedin.com/in/prageeth-weersekara-6a89a0213',
-  cv: '/cv.pdf',
+  cv: '/Prageeth_Weerasekara_CV.pdf',
   photo: '/prageeth.png',
   photoAlt: '/PraGeeYa.jpeg',
   available: true,
